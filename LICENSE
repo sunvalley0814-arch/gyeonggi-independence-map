@@ -1,0 +1,25 @@
+Copyright (c) 2026 sunvalley0814-arch. All rights reserved.
+
+이 저장소와 이 저장소로 공개되는 웹 지도(https://sunvalley0814-arch.github.io/gyeonggi-independence-map/)의
+소스 코드, 가공한 자료(본적 위치 맞춤, 이동 경로 추출, 행정구역 가공 결과 등), 화면 구성은
+저작권자에게 있습니다.
+
+1. 누구나 웹 지도를 열람하고 개인적인 학습·조사에 참고할 수 있습니다.
+2. 저작권자의 사전 서면 허락 없이 위 내용의 전부 또는 일부를 복제, 수정, 2차적 저작물 작성,
+   재배포, 다른 웹사이트·서비스에 게시하거나 상업적으로 이용할 수 없습니다.
+3. 지도를 소개할 때는 위 웹 지도 주소로 연결(링크)해 주십시오.
+
+원자료(국가보훈부 공훈전자사료관 공개 API, 국사편찬위원회 역사지리정보 데이터베이스,
+경기데이터드림 공공데이터, OpenStreetMap)는 각 제공 기관의 이용 조건을 따르며,
+이 라이선스는 원자료 자체에 대한 권리를 주장하지 않습니다.
+
+이용 허락 문의: 이 저장소의 Issues
+
+---
+
+Copyright (c) 2026 sunvalley0814-arch. All rights reserved.
+
+The source code, processed data and design of this repository and its web map may not be
+copied, modified, redistributed, republished or used commercially without prior written
+permission from the copyright holder. Viewing the web map for personal study is permitted.
+Underlying public data remains subject to the terms of its original providers.
